@@ -98,5 +98,29 @@
         "type": "moebooru",
         "nsfw": false,
         "config": null
+    },
+    {
+        "domain": "derpibooru.org",
+        "type": "philomena",
+        "nsfw": true,
+        "config": null
+    },
+    {
+        "domain": "furbooru.org",
+        "type": "philomena",
+        "nsfw": true,
+        "config": null
+    },
+    {
+        "domain": "manebooru.art",
+        "type": "philomena",
+        "nsfw": true,
+        "config": null
+    },
+    {
+        "domain": "tantabus.ai",
+        "type": "philomena",
+        "nsfw": true,
+        "config": null
     }
 ]
