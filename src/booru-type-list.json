@@ -78,5 +78,13 @@
     "singlePost": true,
     "tags": true,
     "random": true
+  },
+  {
+    "type": "gelbooru_v1",
+    "initialPageID": 0,
+    "posts": true,
+    "singlePost": true,
+    "tags": false,
+    "random": false
   }
 ]
