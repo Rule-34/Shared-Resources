@@ -70,5 +70,13 @@
         "singlePost": true,
         "tags": true,
         "random": false
+    },
+    {
+        "type": "philomena",
+        "initialPageID": 1,
+        "posts": true,
+        "singlePost": true,
+        "tags": true,
+        "random": true
     }
 ]
