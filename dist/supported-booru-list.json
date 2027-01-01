@@ -11,7 +11,7 @@
         "nsfw": true,
         "config": {
             "options": {
-                "HTTPScheme": "http"
+                "HTTPScheme": "https"
             }
         }
     },
@@ -94,7 +94,7 @@
         "config": null
     },
     {
-        "domain": "sakugabooru.com",
+        "domain": "www.sakugabooru.com",
         "type": "moebooru",
         "nsfw": false,
         "config": null
