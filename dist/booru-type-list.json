@@ -69,7 +69,7 @@
         "posts": true,
         "singlePost": true,
         "tags": true,
-        "random": false
+        "random": true
     },
     {
         "type": "philomena",
