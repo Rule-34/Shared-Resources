@@ -11,7 +11,7 @@
     "nsfw": true,
     "config": {
       "options": {
-        "HTTPScheme": "http"
+        "HTTPScheme": "https"
       }
     }
   },
